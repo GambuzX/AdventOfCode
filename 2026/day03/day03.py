@@ -61,7 +61,7 @@ def part2(text: str):
             if s1 != '#':
                 continue
             saved_locations.append([i,j])
-    print(saved_locations)
+            
     for iter in range(len(saved_locations)):
         pos1 = saved_locations[iter]
         for iter2 in range(iter+1, len(saved_locations)):
